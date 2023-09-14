@@ -1,0 +1,1 @@
+Today we worked with the CPUs memory we used are virtual machines and learned about the how memory is only that you cant do multiple things at once. the machines were relatively easy to use. 
